@@ -15,6 +15,13 @@ You are an outsider indie dev trying to make his/her way through the chaos of GD
 - Nap areas 
 - Stat Card 
 
+### Mechanics 
+- Twitter (Twetter?) Followers: befriending attendees and the general public will boost your profile on social media
+- Cash: Growing the fan base will allow you to sell more games. Cash buys you better convention passes, food/drink, advertising, gifts, and bribes, even? 
+- Stamina: It takes a lot of energy to wheel and deal around the convention. You need to take breaks every so often to catch up. Sleeping areas include hallways, back alleys, a penthouse suite (unlockable) or in the lounge.
+- Business Cards: Passing out more cards will boost your fame.
+- Diplomacy Check (Charisma? something like that): Used to make friends faster or convince people that your game is the shit. 
+
 ### Areas
 The main convention has a multitude of areas to explore. Some will be unlocked through events or upgraded badge access. 
 
