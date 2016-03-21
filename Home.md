@@ -1,57 +1,11 @@
-### Pitch
-You are an outsider indie dev trying to make his/her way through the chaos of GDC. You show up as the conference begins, hoping to get in, make connections, and pitch your game. 
+### Project Conventions 
 
-### Feature List
-- Customizable Character (Hair, skin color, shirt, bottoms, shoes)
-- Business Card System
-- Mini games (street crossing, puzzles, swag collector, waiting in lines)
-- Stats System
-- Stamina
-- Hunger
-- Rival encounters
-- Lawn Area game
-- Crazy people interactions
-- The blue cult
-- Nap areas 
-- Stat Card 
+#### Room Layers 
+Using any number of layers to determine depth. The baseline is 1000000, where foreground decrements 100000. So from deepest to nearest, layers would look like:
 
-### Areas
-The main convention has a multitude of areas to explore. Some will be unlocked through events or upgraded badge access. 
+- Behind map '11000000`
+- Map Ground `1000000`
+- Collision Objects `900000`
+- Above Player `800000`
 
-- Outside areas
-    - Main Intersection of the street 
-    - Food carts/trucks
-    - Dingy alleyways 
-    - Staircase/walkway
-    - Garden, lawn, fountains
-    - Coffee Shop 
-    - Construction zone
-    - Rooftop
-- Convention Areas 
-    - Registration 
-    - Elevators 
-    - Indie Floor 
-    - Expo Floor 
-    - Speaker Rooms 
-    - Concessions 
-    - Lounge 
-    - Cafeteria 
-    - Coffee/water stations 
-    - Bars 
-    - Coat Check 
-    - Business zone 
-    - Press room
-    - Hallways
-    
-- Party zones 
-    - Crazy club party 
-    - Networking mixer 
-    - Awards ballroom 
-
-- Misc Areas (could be connected wherever)
-    - Some evil convention overlord's chamber 
-
-### Funny Ideas 
-- Indie floor has a ton of mini games 
-- VR Demos keep breaking/glitching out 
-- Blue cult 
+All objects that the player can be either in front of or behind, needs a script to set it's depth to the negative y-value. This includes any moving objects and NPCs. As the player moves above the object, their layer will be under the object that should cover them, and vice versa.
