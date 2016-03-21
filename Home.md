@@ -3,7 +3,7 @@
 #### Room Layers 
 Using any number of layers to determine depth. The baseline is 1000000, where foreground decrements 100000. So from deepest to nearest, layers would look like:
 
-- Behind map '11000000`
+- Behind map `11000000`
 - Map Ground `1000000`
 - Collision Objects `900000`
 - Above Player `800000`
