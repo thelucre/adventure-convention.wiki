@@ -42,17 +42,14 @@ The main convention has a multitude of areas to explore. Some will be unlocked t
     - Business zone 
     - Press room
     - Hallways
-    - 
     
 - Party zones 
     - Crazy club party 
     - Networking mixer 
     - Awards ballroom 
-    - 
+
 - Misc Areas (could be connected wherever)
     - Some evil convention overlord's chamber 
-- 
-- 
 
 ### Funny Ideas 
 - Indie floor has a ton of mini games 
