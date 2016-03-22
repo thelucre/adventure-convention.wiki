@@ -1,3 +1,7 @@
+### Plot Milestones
+- You arrive by bus, super tired 
+- The bus drops you off at Boscone Center, to a bustling intersecting with this conference just opening. Unfortunately, you don't have a ticket in.
+
 ### Rivalry
 Your rival and ex-partner is the primary antagonist. S/he has thousands more twitter followers, got the game that you originally designed purchased by a big publisher (Miskrosorft, Serny, Nantendo?) and is getting tons of love at the convention. S/he is at all the dopest parties, is kicking it VIP constantly, and keeps trash talking you work. Your goal is to humble-ize your partner and eventually, make amends. Depending on how well you succeed at this you could:
 
